@@ -55,7 +55,7 @@
     <string name="padding_top">Superior</string>
     <string name="padding_bottom">Inferior</string>
     <string name="set_widgetRadius">Raio dos cantos do widget</string>
-    <string name="set_widgetPadding">Preenchimento do widget</string>
+    <string name="set_widgetPadding">Espaçamento do widget</string>
     <string name="set_autoAdd">Adicionar ícones de novos aplicativos à tela inicial</string>
     <string name="set_hideClock">Ocultar relógio da barra de status</string>
     <string name="set_hideClock_info">Na tela inicial. Requer uma permissão única concedida por um computador</string>
@@ -142,7 +142,7 @@
     <string name="set_folderNames">Mostrar nome da pasta</string>
     <string name="set_folderCols">Colunas</string>
     <string name="set_folderRows">Linhas</string>
-    <string name="folderGrid_auto">Automático</string>
+    <string name="folderGrid_auto">Auto</string>
     <string name="set_shape">Formato dos ícones</string>
     <string name="set_reshape">Remodelar ícones antigos</string>
     <string name="reshape_off">Desativado</string>
@@ -239,7 +239,7 @@
     <string name="a11y_folder_item">%1$s, pasta</string>
     <string name="favourites">Favoritos</string>
     <string name="in_groups">Em %1$s</string>
-    <string name="engine_browser">Aplicativo de pesquisa na web padrão</string>
+    <string name="engine_browser">Aplicativo padrão de busca na web</string>
     <string name="engine_google">Google</string>
     <string name="engine_duckduckgo">DuckDuckGo</string>
     <string name="engine_bing">Bing</string>
@@ -266,7 +266,7 @@
     <string name="shape_circle">Redondo</string>
     <string name="shape_square">Quadrado</string>
     <string name="shape_rounded">Quadrado arredondado</string>
-    <string name="shape_squircle">Superelipse</string>
+    <string name="shape_squircle">Quadrírculo</string>
     <string name="shape_teardrop">Gota</string>
     <string name="shape_pebble">Seixo</string>
     <string name="shape_flower">Flor</string>
@@ -368,7 +368,7 @@
     <string name="sec_results">Resultados</string>
     <string name="sec_icons">Ícones</string>
     <string name="sec_animation">Animação</string>
-    <string name="sec_popups">Menus &amp; pop-ups</string>
+    <string name="sec_popups">Menus &amp; popups</string>
     <string name="sec_buttons">Ações dos botões</string>
     <string name="sec_gestures">Gestos</string>
     <string name="panel_launcher">Launcher</string>
@@ -536,7 +536,7 @@
     <string name="charged">Carregado</string>
     <string name="search">Pesquisar</string>
     <string name="voice_search">Pesquisa por voz</string>
-    <string name="pages_hint">Toque para abrir · toque em ⌂ para tornar principal · segure e arraste para mover ou remover</string>
+    <string name="pages_hint">Toque para abrir · toque em ⌂ para definir como tela inicial · mantenha pressionado e arraste para mover ou remover</string>
     <string name="page_set_default">Definir como página padrão</string>
     <string name="page_remove">Remover página</string>
     <string name="page_add">Adicionar página</string>
@@ -857,9 +857,9 @@
     <string name="sec_drawer_appearance">Aparência &amp; layout</string>
     <string name="sec_drawer_browsing">Navegação &amp; organizar</string>
     <string name="sec_drawer_groups">Grupos &amp; aplicativos</string>
-    <string name="sheet_grid_padding">Grade &amp; preenchimento</string>
+    <string name="sheet_grid_padding">Grade &amp; espaçamento</string>
     <string name="sheet_tab_grid">Grade</string>
-    <string name="sheet_tab_padding">Preenchimento</string>
+    <string name="sheet_tab_padding">Espaçamento</string>
     <string name="sheet_icons_labels">Ícones &amp; rótulos</string>
     <string name="sheet_tab_size">Tamanho</string>
     <string name="sheet_tab_font_color">Fonte &amp; cor</string>
@@ -870,7 +870,7 @@
     <string name="search_bar_off_unused">Não usado enquanto a barra de pesquisa estiver desativada</string>
     <string name="indicator_tap_preview">Toque na prévia para avançar pelas páginas · Página %1$d de 3</string>
     <string name="indicator_plain_info">Pontos iguais; a página ativa acende</string>
-    <string name="indicator_signal_info">Ponto da página ativa na cor de destaque signal</string>
+    <string name="indicator_signal_info">Indicador de página ativa em cor de destaque</string>
     <string name="indicator_dots_info">O ponto ativo se estende em formato de pílula</string>
     <string name="indicator_line_info">Segmento deslizante ao longo de uma barra fina</string>
     <string name="indicator_none_info">Ocultar a linha do indicador de página</string>
@@ -913,7 +913,7 @@
     <string name="status_bar_dark_toggle">Ícones escuros na barra de status</string>
     <string name="indicator_hidden_preview">O indicador de página está oculto</string>
     <string name="widget_frame_summary">%1$d dp de cantos · %2$d%% de preenchimento</string>
-    <string name="grid_padding_suffix">Preenchimento de %1$s</string>
+    <string name="grid_padding_suffix">Espaçamento de %1$s</string>
     <string name="color_follows_theme">Segue o tema</string>
 
 	<!-- Consolidated Settings rows & sheets (Folders, Notification badges) -->
@@ -935,14 +935,14 @@
     <string name="folder_grid_auto_summary">Automático · Ajusta ao conteúdo da pasta</string>
     <string name="folder_grid_custom_summary">%1$s cols · %2$s linhas</string>
     <plurals name="folder_grid_preview_scrolls">
-        <item quantity="one">9 Aplicativos de exemplo · %1$d col × %2$d linha visível · Rolar para o restante</item>
-        <item quantity="other">9 Aplicativos de exemplo · %1$d col × %2$d linhas visíveis · Rolar para o restante</item>
+        <item quantity="one">9 Aplicativos de exemplo · %1$d col. × %2$d lin. visível · Rolar para o restante</item>
+        <item quantity="other">9 Aplicativos de exemplo · %1$d col. × %2$d lin. visíveis · Rolar para o restante</item>
     </plurals>
     <plurals name="folder_grid_preview_fits">
-        <item quantity="one">9 Aplicativos de exemplo · %1$d col × %2$d linha visível · Ajusta tudo perfeitamente</item>
-        <item quantity="other">9 Aplicativos de exemplo · %1$d col × %2$d linhas visíveis · Ajusta tudo perfeitamente</item>
+        <item quantity="one">9 Aplicativos de exemplo · %1$d col. × %2$d lin. visível · Ajusta tudo perfeitamente</item>
+        <item quantity="other">9 Aplicativos de exemplo · %1$d col. × %2$d lin. visíveis · Ajusta tudo perfeitamente</item>
     </plurals>
-    <string name="folder_cols_auto_info">Ajusta o tamanho ao conteúdo automaticamente</string>
+    <string name="folder_cols_auto_info">Se auto ajusta ao conteúdo</string>
     <plurals name="folder_cols_fixed_info">
         <item quantity="one">Fixo %1$d Coluna na largura</item>
         <item quantity="other">Fixo %1$d Colunas na largura</item>
@@ -1034,7 +1034,7 @@
     <string name="action_tab_launcher">Launcher</string>
     <string name="action_tab_system">Sistema</string>
     <string name="action_tab_apps">Aplicativos</string>
-    <string name="action_open_app_info">Abrir qualquer app instalado</string>
+    <string name="action_open_app_info">Abrir qualquer aplicativo instalado</string>
     <string name="action_shortcut_info">Discagem direta, Nova aba, Escrever, etc.</string>
     <string name="action_jump_page_info">Ir direto para uma página específica</string>
 </resources>
